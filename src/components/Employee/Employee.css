@@ -1,0 +1,20 @@
+.employee-container{
+    
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    
+    
+}
+
+.developer-container{
+    margin:40px 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    border-right: 1px solid gray;
+}
+/* .cart-container{
+    margin-top: 50px;
+    background-color: palegreen;
+    padding: 30px 0px 0px 20px;
+    border-radius:10px ;
+} */
